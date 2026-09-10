@@ -1,6 +1,6 @@
 <!-- CONFIG 
 FULL_NAME: Maria Juliana Ferro Bonilla 
-GITHUB_USER: **JulianaFerro1428**   
+GITHUB_USER: JulianaFerro1428  
 -->
 
 # Maria Juliana Ferro Bonilla
